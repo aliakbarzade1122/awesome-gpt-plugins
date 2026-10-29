@@ -37,7 +37,7 @@ Very useful for working with my Linux computer and letting ChatGPT handle comput
 Allows AI to interact with websites through a real browser and perform browser-based tasks.
 
 **Why install it?**
-- Feels similar to Claude's browser capabilities and ChatGPT Plus browser features.
+- Feels similar to the Cloud Browser available in ChatGPT Plus Work.
 - Powerful for browser automation.
 - Lets me see the browser working live, which makes it easier to understand what the AI is doing.
 
